@@ -1,0 +1,1765 @@
+{
+  "total_files": 210,
+  "items": [
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "Foodmart_k10_seed0.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "Foodmart_k10_seed1.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "Foodmart_k10_seed2.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "Foodmart_k10_seed3.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "Foodmart_k10_seed4.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "Foodmart_k25_seed0.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "Foodmart_k25_seed1.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "Foodmart_k25_seed2.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "Foodmart_k25_seed3.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "Foodmart_k25_seed4.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 0,
+      "file": "Foodmart_k50_seed0.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 1,
+      "file": "Foodmart_k50_seed1.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 2,
+      "file": "Foodmart_k50_seed2.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 3,
+      "file": "Foodmart_k50_seed3.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 4,
+      "file": "Foodmart_k50_seed4.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 0,
+      "file": "Foodmart_k100_seed0.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 1,
+      "file": "Foodmart_k100_seed1.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 2,
+      "file": "Foodmart_k100_seed2.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 3,
+      "file": "Foodmart_k100_seed3.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 4,
+      "file": "Foodmart_k100_seed4.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 0,
+      "file": "Foodmart_len1_k10_seed0.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 1,
+      "file": "Foodmart_len1_k10_seed1.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 2,
+      "file": "Foodmart_len1_k10_seed2.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 3,
+      "file": "Foodmart_len1_k10_seed3.txt"
+    },
+    {
+      "dataset": "Foodmart",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 4,
+      "file": "Foodmart_len1_k10_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "Mushrooms_k10_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "Mushrooms_k10_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "Mushrooms_k10_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "Mushrooms_k10_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "Mushrooms_k10_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "Mushrooms_k25_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "Mushrooms_k25_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "Mushrooms_k25_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "Mushrooms_k25_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "Mushrooms_k25_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 0,
+      "file": "Mushrooms_k50_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 1,
+      "file": "Mushrooms_k50_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 2,
+      "file": "Mushrooms_k50_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 3,
+      "file": "Mushrooms_k50_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 4,
+      "file": "Mushrooms_k50_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 0,
+      "file": "Mushrooms_k100_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 1,
+      "file": "Mushrooms_k100_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 2,
+      "file": "Mushrooms_k100_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 3,
+      "file": "Mushrooms_k100_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 4,
+      "file": "Mushrooms_k100_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 0,
+      "file": "Mushrooms_len1_k10_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 1,
+      "file": "Mushrooms_len1_k10_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 2,
+      "file": "Mushrooms_len1_k10_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 3,
+      "file": "Mushrooms_len1_k10_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 4,
+      "file": "Mushrooms_len1_k10_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 0,
+      "file": "Mushrooms_len2_k10_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 1,
+      "file": "Mushrooms_len2_k10_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 2,
+      "file": "Mushrooms_len2_k10_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 3,
+      "file": "Mushrooms_len2_k10_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 4,
+      "file": "Mushrooms_len2_k10_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 0,
+      "file": "Mushrooms_len3_k10_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 1,
+      "file": "Mushrooms_len3_k10_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 2,
+      "file": "Mushrooms_len3_k10_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 3,
+      "file": "Mushrooms_len3_k10_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 4,
+      "file": "Mushrooms_len3_k10_seed4.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "Mushrooms_lenge2_k10_seed0.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "Mushrooms_lenge2_k10_seed1.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "Mushrooms_lenge2_k10_seed2.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "Mushrooms_lenge2_k10_seed3.txt"
+    },
+    {
+      "dataset": "Mushrooms",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "Mushrooms_lenge2_k10_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "Retail_k10_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "Retail_k10_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "Retail_k10_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "Retail_k10_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "Retail_k10_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "Retail_k25_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "Retail_k25_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "Retail_k25_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "Retail_k25_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "Retail_k25_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 0,
+      "file": "Retail_k50_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 1,
+      "file": "Retail_k50_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 2,
+      "file": "Retail_k50_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 3,
+      "file": "Retail_k50_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 4,
+      "file": "Retail_k50_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 0,
+      "file": "Retail_k100_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 1,
+      "file": "Retail_k100_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 2,
+      "file": "Retail_k100_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 3,
+      "file": "Retail_k100_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 4,
+      "file": "Retail_k100_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 0,
+      "file": "Retail_len1_k10_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 1,
+      "file": "Retail_len1_k10_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 2,
+      "file": "Retail_len1_k10_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 3,
+      "file": "Retail_len1_k10_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 4,
+      "file": "Retail_len1_k10_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 0,
+      "file": "Retail_len2_k10_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 1,
+      "file": "Retail_len2_k10_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 2,
+      "file": "Retail_len2_k10_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 3,
+      "file": "Retail_len2_k10_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 2,
+      "k": 10,
+      "seed": 4,
+      "file": "Retail_len2_k10_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 0,
+      "file": "Retail_len3_k10_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 1,
+      "file": "Retail_len3_k10_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 2,
+      "file": "Retail_len3_k10_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 3,
+      "file": "Retail_len3_k10_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 4,
+      "file": "Retail_len3_k10_seed4.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "Retail_lenge2_k10_seed0.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "Retail_lenge2_k10_seed1.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "Retail_lenge2_k10_seed2.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "Retail_lenge2_k10_seed3.txt"
+    },
+    {
+      "dataset": "Retail",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "Retail_lenge2_k10_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "T10I4D100K_k10_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "T10I4D100K_k10_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "T10I4D100K_k10_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "T10I4D100K_k10_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "T10I4D100K_k10_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "T10I4D100K_k25_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "T10I4D100K_k25_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "T10I4D100K_k25_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "T10I4D100K_k25_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "T10I4D100K_k25_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 0,
+      "file": "T10I4D100K_k50_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 1,
+      "file": "T10I4D100K_k50_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 2,
+      "file": "T10I4D100K_k50_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 3,
+      "file": "T10I4D100K_k50_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 4,
+      "file": "T10I4D100K_k50_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 0,
+      "file": "T10I4D100K_k100_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 1,
+      "file": "T10I4D100K_k100_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 2,
+      "file": "T10I4D100K_k100_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 3,
+      "file": "T10I4D100K_k100_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 4,
+      "file": "T10I4D100K_k100_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 0,
+      "file": "T10I4D100K_len1_k10_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 1,
+      "file": "T10I4D100K_len1_k10_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 2,
+      "file": "T10I4D100K_len1_k10_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 3,
+      "file": "T10I4D100K_len1_k10_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 4,
+      "file": "T10I4D100K_len1_k10_seed4.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "T10I4D100K_lenge2_k10_seed0.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "T10I4D100K_lenge2_k10_seed1.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "T10I4D100K_lenge2_k10_seed2.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "T10I4D100K_lenge2_k10_seed3.txt"
+    },
+    {
+      "dataset": "T10I4D100K",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "T10I4D100K_lenge2_k10_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "RecordLink_k10_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "RecordLink_k10_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "RecordLink_k10_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "RecordLink_k10_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "RecordLink_k10_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "RecordLink_k25_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "RecordLink_k25_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "RecordLink_k25_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "RecordLink_k25_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "RecordLink_k25_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 0,
+      "file": "RecordLink_k50_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 1,
+      "file": "RecordLink_k50_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 2,
+      "file": "RecordLink_k50_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 3,
+      "file": "RecordLink_k50_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 50,
+      "seed": 4,
+      "file": "RecordLink_k50_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 0,
+      "file": "RecordLink_k100_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 1,
+      "file": "RecordLink_k100_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 2,
+      "file": "RecordLink_k100_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 3,
+      "file": "RecordLink_k100_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "size_sweep",
+      "k": 100,
+      "seed": 4,
+      "file": "RecordLink_k100_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 0,
+      "file": "RecordLink_len3_k10_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 1,
+      "file": "RecordLink_len3_k10_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 2,
+      "file": "RecordLink_len3_k10_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 3,
+      "file": "RecordLink_len3_k10_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "exact_len",
+      "len": 3,
+      "k": 10,
+      "seed": 4,
+      "file": "RecordLink_len3_k10_seed4.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "RecordLink_lenge2_k10_seed0.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "RecordLink_lenge2_k10_seed1.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "RecordLink_lenge2_k10_seed2.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "RecordLink_lenge2_k10_seed3.txt"
+    },
+    {
+      "dataset": "RecordLink",
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "RecordLink_lenge2_k10_seed4.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 0,
+      "file": "Chainstore_k10_seed0.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 1,
+      "file": "Chainstore_k10_seed1.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 2,
+      "file": "Chainstore_k10_seed2.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 3,
+      "file": "Chainstore_k10_seed3.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 10,
+      "seed": 4,
+      "file": "Chainstore_k10_seed4.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 0,
+      "file": "Chainstore_k25_seed0.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 1,
+      "file": "Chainstore_k25_seed1.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 2,
+      "file": "Chainstore_k25_seed2.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 3,
+      "file": "Chainstore_k25_seed3.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "size_sweep",
+      "k": 25,
+      "seed": 4,
+      "file": "Chainstore_k25_seed4.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 0,
+      "file": "Chainstore_len1_k10_seed0.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 1,
+      "file": "Chainstore_len1_k10_seed1.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 2,
+      "file": "Chainstore_len1_k10_seed2.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 3,
+      "file": "Chainstore_len1_k10_seed3.txt"
+    },
+    {
+      "dataset": "Chainstore",
+      "type": "exact_len",
+      "len": 1,
+      "k": 10,
+      "seed": 4,
+      "file": "Chainstore_len1_k10_seed4.txt"
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "Foodmart_ge2_lenge2_k10_seed0.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "Foodmart_ge2_lenge2_k10_seed1.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "Foodmart_ge2_lenge2_k10_seed2.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "Foodmart_ge2_lenge2_k10_seed3.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "Foodmart_ge2_lenge2_k10_seed4.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 0,
+      "file": "Foodmart_ge2_lenge2_k25_seed0.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 1,
+      "file": "Foodmart_ge2_lenge2_k25_seed1.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 2,
+      "file": "Foodmart_ge2_lenge2_k25_seed2.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 3,
+      "file": "Foodmart_ge2_lenge2_k25_seed3.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 4,
+      "file": "Foodmart_ge2_lenge2_k25_seed4.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 0,
+      "file": "Foodmart_ge2_lenge2_k50_seed0.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 1,
+      "file": "Foodmart_ge2_lenge2_k50_seed1.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 2,
+      "file": "Foodmart_ge2_lenge2_k50_seed2.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 3,
+      "file": "Foodmart_ge2_lenge2_k50_seed3.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Foodmart_ge2",
+      "m": 0.0005,
+      "n": 0.0015,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 4,
+      "file": "Foodmart_ge2_lenge2_k50_seed4.txt",
+      "ri_total": 167,
+      "ri_ge2": 86
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 0,
+      "file": "Chainstore_ge2_lenge2_k10_seed0.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 1,
+      "file": "Chainstore_ge2_lenge2_k10_seed1.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 2,
+      "file": "Chainstore_ge2_lenge2_k10_seed2.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 3,
+      "file": "Chainstore_ge2_lenge2_k10_seed3.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 10,
+      "seed": 4,
+      "file": "Chainstore_ge2_lenge2_k10_seed4.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 0,
+      "file": "Chainstore_ge2_lenge2_k25_seed0.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 1,
+      "file": "Chainstore_ge2_lenge2_k25_seed1.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 2,
+      "file": "Chainstore_ge2_lenge2_k25_seed2.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 3,
+      "file": "Chainstore_ge2_lenge2_k25_seed3.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 25,
+      "seed": 4,
+      "file": "Chainstore_ge2_lenge2_k25_seed4.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 0,
+      "file": "Chainstore_ge2_lenge2_k50_seed0.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 1,
+      "file": "Chainstore_ge2_lenge2_k50_seed1.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 2,
+      "file": "Chainstore_ge2_lenge2_k50_seed2.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 3,
+      "file": "Chainstore_ge2_lenge2_k50_seed3.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    },
+    {
+      "dataset": "Chainstore_ge2",
+      "m": 0.001,
+      "n": 0.003,
+      "type": "len_ge2",
+      "k": 50,
+      "seed": 4,
+      "file": "Chainstore_ge2_lenge2_k50_seed4.txt",
+      "ri_total": 1124,
+      "ri_ge2": 253
+    }
+  ],
+  "code_sha256": {
+    "MRC-main/MY_MIN.py": "c50922922200d58e5eb86e1471e1343dd560072de4fa3308addfb4a8257d2a7b",
+    "MRC-main/MY_MAX.py": "b92a2ec6d65e4beec8decf9cac2bd6db20018641fa84ec169248b6647b79ec57",
+    "MRC/52300043_52300134.py": "b262c2668dc00d27c917bb6b91b2666df0a6e04fe2d21e1611dc04ff115cee71"
+  },
+  "frozen_datasets_provenance": {
+    "Foodmart": {
+      "raw_file": "MRC-main/foodmartFIM.txt",
+      "raw_sha256": "8762f2000459e94ee166bd813763567b2b60dfb24970e1cffec497b23a694081",
+      "frozen_d_file": "reconstructed_datasets/Foodmart_m0.003_n0.006_sri10/Foodmart_d.txt",
+      "frozen_d_sha256": "8762f2000459e94ee166bd813763567b2b60dfb24970e1cffec497b23a694081",
+      "raw_equals_frozen_d": true,
+      "frozen_r_sha256": "701257f540d2787b43239a546836c11747273c3a964753ff69c46205695aca50",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "b7bd88bc33b225cecab5bd743b5b6e66ba6419461f0dc7eb650eff1f7e83d462",
+        "seed1": "f2257aae842603190291506a22c7faa8ebc84f2e7d09c6ba1e413c65364cde86",
+        "seed2": "db9dc84e77493583cb74275bc800e3e307163f94d487a7304e54bf5de3bd471c",
+        "seed3": "c6e0a04485c4ddd714e1b271c20611a5d558cd074f91574d236b8751d3c5a1f8",
+        "seed4": "ae46e1a5f071d2d7ce7cbc0f79f0b42d0b11e35e8a5ebd71c984f43a7e45f2fe"
+      },
+      "m": 0.003,
+      "n": 0.006,
+      "num_sri": 10,
+      "threshold_source": "Bài báo gốc không công bố (m, n); chọn [0.003, 0.006) trên dữ liệu SPMF đầy đủ (4,141 tx) cho 610 RIs, đủ mẫu cho 10 SRIs với HF=0, MC=0.0000.",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); có đủ 5 file seed0..seed4 và benchmark_summary.json chạy đủ 5 seed."
+    },
+    "Mushrooms": {
+      "raw_file": "MRC-main/mushrooms.txt",
+      "raw_sha256": "3bc1159b06baa231932810d1d58cbb958684be88b6daa8e3672f8d76c5f0eb98",
+      "frozen_d_file": "reconstructed_datasets/Mushrooms_m0.45_n0.65_sri10/Mushrooms_d.txt",
+      "frozen_d_sha256": "12f051e482c2a58d4ea682080820bb31e249314c5d6f28dd2a4cd5a1fccdb95a",
+      "raw_equals_frozen_d": false,
+      "frozen_r_sha256": "6b970b7e5d1d73278729bd597479d70586a37520b9188e2bec2203d2ed05a306",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "82702be5fb5ed0e64157101d973b3663e8e792353f34a3fd65fc19fd79e5238a",
+        "seed1": "702367f2bfa1ce73a15206a3ba239e79acaf87b0117c704ac55810be848f8cbf",
+        "seed2": "c46767cf09ac30917f05203040f67e21d49af5dbacb26d663cbd252e1ff4a9ff",
+        "seed3": "a65efc66e16d5157136572da29bb6e9464c88b9e9f4e3aadea05292a646fa213",
+        "seed4": "e3068421bf68ebcc0bed4431423a1057e50426747d167ebfad54d70c49614ddf"
+      },
+      "m": 0.45,
+      "n": 0.65,
+      "num_sri": 10,
+      "threshold_source": "MY_MAX.py (GitHub) dòng 113 dùng hệ số 0.6; chọn [0.45, 0.65) bao quanh vùng 0.6 (không đặt trực tiếp m=0.6) để thu 230 RIs và tái hiện MC≈0.46 gần Fig. 4(a) (~0.44-0.45).",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); có đủ 5 file seed0..seed4 và benchmark_summary.json chạy đủ 5 seed; kiểm chứng out-of-sample v2 (Mush_k10_seed1..2) đọc từ sri_variants/Mushrooms/.",
+      "raw_equals_frozen_d_note": "Khác byte do khoảng trắng cuối dòng và định dạng xuống dòng (LF -> CRLF); nội dung token của toàn bộ giao dịch giống hệt nhau."
+    },
+    "Retail": {
+      "raw_file": "MRC-main/retail.txt",
+      "raw_sha256": "732c26de19888cb570d3fbb97e47206a9b1c0ce064f85dc1403314ba38f04eaa",
+      "frozen_d_file": "reconstructed_datasets/Retail_m0.005_n0.01_sri25/Retail_d.txt",
+      "frozen_d_sha256": "732c26de19888cb570d3fbb97e47206a9b1c0ce064f85dc1403314ba38f04eaa",
+      "raw_equals_frozen_d": true,
+      "frozen_r_sha256": "d80f94b7dc136604e539c29c3717bd721b1a2dddbda2c87a186e2173bcaa1855",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "155a09265eff701ce5159dcc554922b338a4ed9895aca2e5ab6fee92ae41846f",
+        "seed1": "6b5d27d5176f332695aab6f424cbb4e918abc162975221a94a2518181e2c21f8",
+        "seed2": "3670c6210ccce3cf1ed994ecbfcc999fe3fbf9c0bea2cdb94231cd61d0e15428",
+        "seed3": "5468f026cf88a2a1d981c936387178d0265500330b4be2824fa0ac14902f0047",
+        "seed4": "79b30c05e8f3ab43e75aa55dfd897ac7e1be1226e4823d58aee043d98689fffb"
+      },
+      "m": 0.005,
+      "n": 0.01,
+      "num_sri": 25,
+      "threshold_source": "Bài báo gốc không công bố (m, n); chọn [0.005, 0.01) trên dữ liệu SPMF (88,162 tx) thu 421 RIs và mốc đầu 25 SRIs như Fig. 4(c).",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); có đủ 5 file seed0..seed4 và benchmark_summary.json chạy đủ 5 seed."
+    },
+    "T10I4D100K": {
+      "raw_file": "MRC-main/T10I4D100K.txt",
+      "raw_sha256": "949983f61aa976d1b774474fadd31c5f15775b24728a5e7c8b79801822ab3f89",
+      "frozen_d_file": "reconstructed_datasets/T10I4D100K_m0.01_n0.02_sri10/T10I4D100K_d.txt",
+      "frozen_d_sha256": "949983f61aa976d1b774474fadd31c5f15775b24728a5e7c8b79801822ab3f89",
+      "raw_equals_frozen_d": true,
+      "frozen_r_sha256": "1411331419cdae0dcc9dcfa9f74df77a121919a9cec2b30162f6b6dc99896702",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "2f65625305e6682e7c1d2911f9f032d7909428c0fba3071791c902a89eef2a4f",
+        "seed1": "377ca4b67775889f3e646142f951b1a2c738f37bb3939d73a96ce1612f7e151b",
+        "seed2": "aedef79f4a4f9852407ce1bd85bcd08f76a4403c3d4d93dcb094911d0c8450ab",
+        "seed3": "98eaa93b7eea8473ad34bc7ab4cc308871f1ababcce28a7de4e393931af73062",
+        "seed4": "098cd9e6960cd8f1ddba8a5ca63f8743db92885be60723033851e764eeac05d7"
+      },
+      "m": 0.01,
+      "n": 0.02,
+      "num_sri": 10,
+      "threshold_source": "Bài báo gốc không công bố (m, n); chọn [0.01, 0.02) trên dữ liệu SPMF (100,000 tx) thu 230 RIs với 10 SRIs, MC=0.0045, ISS=0.9518.",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); thư mục đóng băng có 5 file seed0..seed4 nhưng benchmark_summary.json hiện chỉ chạy 1 seed (seed0)."
+    },
+    "RecordLink": {
+      "raw_file": "MRC-main/RecordLink.txt",
+      "raw_sha256": "c0d3f7e9cdec0944fd446d44d5e5e75844a13177a7bb0e2167f00bf38db78517",
+      "frozen_d_file": "reconstructed_datasets/RecordLink_m0.014_n0.015_sri10/RecordLink_d.txt",
+      "frozen_d_sha256": "c0d3f7e9cdec0944fd446d44d5e5e75844a13177a7bb0e2167f00bf38db78517",
+      "raw_equals_frozen_d": true,
+      "frozen_r_sha256": "63607d92152eae37c91acba368eecd88e80c6052dda0be099cb57796f643db6e",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "98321347f20ce8018d33e405848e45b8ffa96c0532505ef0b04088e36318bfd4"
+      },
+      "m": 0.014,
+      "n": 0.015,
+      "num_sri": 10,
+      "threshold_source": "Kế thừa trực tiếp ngưỡng m=0.014 từ MY_MIN.py dòng 111 (trans_num * 0.014); chọn cận trên n=0.015 để sinh 153 RIs và 10 SRIs.",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); thư mục đóng băng chỉ có 1 file seed0 và benchmark_summary.json chạy 1 seed (seed0); kiểm chứng out-of-sample v2 (RL_k10_seed0..4) đọc từ sri_variants/RecordLink/."
+    },
+    "Chainstore": {
+      "raw_file": "MRC-main/chainstoreFIM.txt",
+      "raw_sha256": "f14874852bb35ef4763fe58b92b8254f48a02e468769df62aa63d126318594b0",
+      "frozen_d_file": "reconstructed_datasets/Chainstore_m0.009_n0.012_sri10/Chainstore_d.txt",
+      "frozen_d_sha256": "f14874852bb35ef4763fe58b92b8254f48a02e468769df62aa63d126318594b0",
+      "raw_equals_frozen_d": true,
+      "frozen_r_sha256": "b1c664a56f4d29668f5ff7f61c711e2d407b57651af67c54d2a1f2134b54d3d5",
+      "frozen_sr_seeds_sha256": {
+        "seed0": "5bb6295c7fa48274efa02a6903b8b9f2dfdbb733a62df522a945a98c1e8c2b4a"
+      },
+      "m": 0.009,
+      "n": 0.012,
+      "num_sri": 10,
+      "threshold_source": "Bài báo gốc không công bố (m, n); chọn [0.009, 0.012) trên dữ liệu SPMF (1,112,949 tx) để tái lập tốc độ ~72s gần Fig. 8(e) (~68s).",
+      "seed_usage_note": "seed0 dùng thống nhất cho cả 5 phiên bản (GitHub, 523_baseline, 523_optimized, v1, v2); thư mục đóng băng chỉ có 1 file seed0 và benchmark_summary.json chạy 1 seed (seed0)."
+    }
+  }
+}

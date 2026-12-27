@@ -1,0 +1,218 @@
+[
+  {
+    "dataset": "Foodmart",
+    "algo": "MRC-MIN",
+    "t_github": 0.5767812000121921,
+    "t_523_baseline": 0.5935140999499708,
+    "t_523_optimized": 0.16227129998151213,
+    "speedup_opt_vs_base": 3.6575420300299006,
+    "speedup_opt_vs_gh": 3.5544252130716023,
+    "speedup_base_vs_gh": 0.9718070725881842,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.0,
+      "AC": 0.0,
+      "ISS": 0.9838499891610666,
+      "DSS": 0.9997159929815627
+    }
+  },
+  {
+    "dataset": "Foodmart",
+    "algo": "MRC-MAX",
+    "t_github": 0.7037239000201225,
+    "t_523_baseline": 0.6233461999800056,
+    "t_523_optimized": 0.15996940003242344,
+    "speedup_opt_vs_base": 3.8966589851162943,
+    "speedup_opt_vs_gh": 4.399115705112903,
+    "speedup_base_vs_gh": 1.1289455202304837,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.0,
+      "AC": 0.0,
+      "ISS": 0.9838499891610666,
+      "DSS": 0.9997159929815627
+    }
+  },
+  {
+    "dataset": "Mushrooms",
+    "algo": "MRC-MIN",
+    "t_github": 14.370177799952216,
+    "t_523_baseline": 6.728384900023229,
+    "t_523_optimized": 2.3635215000249445,
+    "speedup_opt_vs_base": 2.84676272246824,
+    "speedup_opt_vs_gh": 6.079986071546442,
+    "speedup_base_vs_gh": 2.135754421525826,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.4636363636363636,
+      "AC": 0.06349206349206349,
+      "ISS": 0.5284248925488496,
+      "DSS": 0.996367783753509
+    }
+  },
+  {
+    "dataset": "Mushrooms",
+    "algo": "MRC-MAX",
+    "t_github": 17.807975200004876,
+    "t_523_baseline": 8.744022900005803,
+    "t_523_optimized": 2.5019247001037,
+    "speedup_opt_vs_base": 3.4949184920087237,
+    "speedup_opt_vs_gh": 7.1177102969033275,
+    "speedup_base_vs_gh": 2.036588353398875,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.6772727272727272,
+      "AC": 0.20224719101123595,
+      "ISS": 0.38848256100937867,
+      "DSS": 0.9945676488783738
+    }
+  },
+  {
+    "dataset": "Retail",
+    "algo": "MRC-MIN",
+    "t_github": 16.55040059995372,
+    "t_523_baseline": 16.95830149995163,
+    "t_523_optimized": 4.2007683999836445,
+    "speedup_opt_vs_base": 4.036952263309174,
+    "speedup_opt_vs_gh": 3.939850766354593,
+    "speedup_base_vs_gh": 0.9759468305243261,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.045454545454545456,
+      "AC": 0.01818181818181818,
+      "ISS": 0.9150475336897026,
+      "DSS": 0.9999046604365976
+    }
+  },
+  {
+    "dataset": "Retail",
+    "algo": "MRC-MAX",
+    "t_github": 17.325829799985513,
+    "t_523_baseline": 17.340495300013572,
+    "t_523_optimized": 4.052691000048071,
+    "speedup_opt_vs_base": 4.278760778901694,
+    "speedup_opt_vs_gh": 4.275142072213254,
+    "speedup_base_vs_gh": 0.9991542629103537,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.0707070707070707,
+      "AC": 0.008086253369272238,
+      "ISS": 0.8805175890656509,
+      "DSS": 0.9999056696944321
+    }
+  },
+  {
+    "dataset": "T10I4D100K",
+    "algo": "MRC-MIN",
+    "t_github": 11.739709799992852,
+    "t_523_baseline": 10.080625700065866,
+    "t_523_optimized": 3.4038012999808416,
+    "speedup_opt_vs_base": 2.961578779619893,
+    "speedup_opt_vs_gh": 3.4489997403958124,
+    "speedup_base_vs_gh": 1.1645814604460658,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.004545454545454545,
+      "AC": 0.0,
+      "ISS": 0.9518224150736393,
+      "DSS": 0.9993772669331344
+    }
+  },
+  {
+    "dataset": "T10I4D100K",
+    "algo": "MRC-MAX",
+    "t_github": 11.622553599998355,
+    "t_523_baseline": 9.319473000010476,
+    "t_523_optimized": 3.2031606000382453,
+    "speedup_opt_vs_base": 2.909461673541814,
+    "speedup_opt_vs_gh": 3.6284642112105097,
+    "speedup_base_vs_gh": 1.2471256260933736,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.004545454545454545,
+      "AC": 0.0,
+      "ISS": 0.9515049909549536,
+      "DSS": 0.999377145665174
+    }
+  },
+  {
+    "dataset": "RecordLink",
+    "algo": "MRC-MIN",
+    "t_github": 55.82476869993843,
+    "t_523_baseline": 51.72167580004316,
+    "t_523_optimized": 14.432312899967656,
+    "speedup_opt_vs_base": 3.5837413004092418,
+    "speedup_opt_vs_gh": 3.8680403540906836,
+    "speedup_base_vs_gh": 1.0793302389458126,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.4405594405594406,
+      "AC": 0.26605504587155965,
+      "ISS": 0.7023078496789626,
+      "DSS": 0.9999998704257337
+    }
+  },
+  {
+    "dataset": "RecordLink",
+    "algo": "MRC-MAX",
+    "t_github": 82.25325800001156,
+    "t_523_baseline": 70.42140220000874,
+    "t_523_optimized": 25.020054499967955,
+    "speedup_opt_vs_base": 2.8145982735608723,
+    "speedup_opt_vs_gh": 3.287493158742596,
+    "speedup_base_vs_gh": 1.1680150555139237,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.4755244755244755,
+      "AC": 0.2268041237113402,
+      "ISS": 0.6292262054639305,
+      "DSS": 0.9999997720433746
+    }
+  },
+  {
+    "dataset": "Chainstore",
+    "algo": "MRC-MIN",
+    "t_github": 239.22707079991233,
+    "t_523_baseline": 53.47676230000798,
+    "t_523_optimized": 47.090768399997614,
+    "speedup_opt_vs_base": 1.1356103142290344,
+    "speedup_opt_vs_gh": 5.080126719697453,
+    "speedup_base_vs_gh": 4.473477086324589,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.0,
+      "AC": 0.0,
+      "ISS": 0.6077864671880313,
+      "DSS": 0.999500217834483
+    }
+  },
+  {
+    "dataset": "Chainstore",
+    "algo": "MRC-MAX",
+    "t_github": 240.16718370001763,
+    "t_523_baseline": 54.91691190004349,
+    "t_523_optimized": 48.57834310003091,
+    "speedup_opt_vs_base": 1.1304813708232166,
+    "speedup_opt_vs_gh": 4.943914682422852,
+    "speedup_base_vs_gh": 4.373282753719942,
+    "max_metric_diff": 0.0,
+    "metrics": {
+      "HF": 0.0,
+      "MC": 0.0,
+      "AC": 0.0,
+      "ISS": 0.6077864671880313,
+      "DSS": 0.999500217834483
+    }
+  }
+]
